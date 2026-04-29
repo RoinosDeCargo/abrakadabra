@@ -17,5 +17,9 @@
   "bugs": {
     "url": "https://github.com/RoinosDeCargo/abrakadabra/issues"
   },
-  "homepage": "https://github.com/RoinosDeCargo/abrakadabra#readme"
+  "homepage": "https://github.com/RoinosDeCargo/abrakadabra#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "pg": "^8.20.0"
+  }
 }
